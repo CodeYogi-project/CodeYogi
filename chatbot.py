@@ -10,7 +10,7 @@ weather_api_key = st.secrets["OPENWEATHER_API_KEY"]
 configure(api_key=gemini_api_key)
 
 # 🤖 Load Gemini model
-model = GenerativeModel("gemini-2.5-flash")
+model = GenerativeModel("gemini-3.5-flash-lite")
 
 # 🕒 Real-time date & time (India Standard Time)
 def get_now():
